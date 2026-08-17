@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter/Colab
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model files (large)
+*.gguf
+*.ggml
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Environment
+.env
+.env.local
+*.secret
+*.key
+
+# Node/React
+node_modules/
+frontend/node_modules/
+frontend/build/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cloudflare/ngrok
+.cloudflared/
+cloudflared
+.ngrok2/
+
+# Temporary
+*.tmp
+*.temp
+public_url.txt
+*.pid
+
+# Keep these
+!.gitkeep
+!README.md
+!LICENSE
+!requirements.txt
+!package.json
